@@ -1,0 +1,8 @@
+/__pycache__/
+/cached_fusion/
+/data/
+/outputs_iid/
+/outputs_noniid/
+/wandb/
+*.pth
+slurm*
