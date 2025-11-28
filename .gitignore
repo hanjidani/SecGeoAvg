@@ -1,0 +1,12 @@
+# Ignore raw and final datasets
+PAMAP2_Dataset/
+PAMAP2_Dataset_Final/
+pamap2_dataset.zip
+
+# SLURM output files
+slurm-*.out
+
+# PyTorch model/logit tensors
+test_logits.pt
+train_logits.pt
+temp.pt
