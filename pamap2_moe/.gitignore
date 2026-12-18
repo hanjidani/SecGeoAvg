@@ -9,4 +9,4 @@ slurm-*.out
 # PyTorch model/logit tensors
 test_logits.pt
 train_logits.pt
-temp.pt
+temp.pt__pycache__/
